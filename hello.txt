@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 bonjour depuis main
+=======
+Bonjour depuis la branche conflit
+>>>>>>> conflit
